@@ -17,12 +17,9 @@
 1. Склонируйте репозиторий на свой компьютер:
    ```bash
    git clone https://github.com/Horick209/crestici.git
+
+
 Откройте файл решения (.sln) в Visual Studio.
-Вот так должна выглядеть поле для игры 
-
-<img width="364" height="482" alt="image" src="https://github.com/user-attachments/assets/9f35216e-c511-47b4-8836-4ee3e40252e2" />
-
-
 Дождитесь восстановления пакетов (если они есть).
 
 Нажмите F5 или кнопку «Пуск» для сборки и запуска игры.
@@ -64,6 +61,11 @@ C# — язык программирования.
 .NET Framework / Windows Forms — платформа и графический интерфейс для создания настольных приложений.
 
 Visual Studio — среда разработки.
+
+Вот так должна выглядеть поле для игры 
+
+<img width="364" height="482" alt="image" src="https://github.com/user-attachments/assets/9f35216e-c511-47b4-8836-4ee3e40252e2" />
+
 
 Как внести свой вклад (Contributing)
 Если вы хотите улучшить игру:
