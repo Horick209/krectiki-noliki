@@ -16,8 +16,11 @@
 Пошаговый процесс установки:
 1. Склонируйте репозиторий на свой компьютер:
    ```bash
-   git clone https://github.com/Horick209/название-репозитория.git
+   git clone https://github.com/Horick209/crestici.git
 Откройте файл решения (.sln) в Visual Studio.
+Вот так должна выглядеть поле для игры 
+<img width="364" height="482" alt="image" src="https://github.com/user-attachments/assets/9f35216e-c511-47b4-8836-4ee3e40252e2" />
+
 
 Дождитесь восстановления пакетов (если они есть).
 
@@ -40,21 +43,8 @@
 
 Пример кода, отвечающего за проверку победы:
 
-csharp
-private bool CheckRows()
-{
-    for (int i = 0; i < 3; i++)
-    {
-        if (buttons[i, 0].Text == current_player &&
-            buttons[i, 1].Text == current_player &&
-            buttons[i, 2].Text == current_player)
-        {
-            return true;
-        }
-    }
-    return false;
-}
-Развертывание (Deploy)
+<img width="507" height="226" alt="image" src="https://github.com/user-attachments/assets/f3776a4e-a2d2-462d-bd6f-a788d3edeebc" />
+
 Для того чтобы запустить игру на другом компьютере без Visual Studio, вам нужно:
 
 В Visual Studio переключить конфигурацию решения с Debug на Release.
