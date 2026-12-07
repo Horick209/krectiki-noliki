@@ -1,55 +1,100 @@
-# Krectiki nolici
+# Крестики-нолики (Tic-Tac-Toe)
 
-проект создан что бы можно было самому себе сделать крестики нолики без рекламы 
+Проект создан, чтобы можно было сыграть в классические крестики-нолики на компьютере без рекламы, лишних уведомлений и подключения к интернету.
 
+## Установка (Instalation)
 
-## Instalation
+Инструкция о том, как получить копию проекта и запустить его на вашем локальном компьютере.
 
-Instructions on how to get a copy of the project and running on your local machine.
+### Необходимые условия (Prerequisites)
 
-### Prerequisites
+Для запуска проекта вам потребуется:
+* **Операционная система:** Windows 7/10/11.
+* **Среда разработки:** Visual Studio 2019 или 2022 (с установленным компонентом «Разработка классических приложений .NET»).
+* **Платформа:** .NET Framework 4.7.2 или выше.
 
-_A guide on how to install the tools needed for running the project._
+Пошаговый процесс установки:
+1. Склонируйте репозиторий на свой компьютер:
+   ```bash
+   git clone https://github.com/ваш-аккаунт/название-репозитория.git
+Откройте файл решения (.sln) в Visual Studio.
 
-Explain the process step by step.
+Дождитесь восстановления пакетов (если они есть).
 
-```bash
-Install something
-```
+Нажмите F5 или кнопку «Пуск» для сборки и запуска игры.
 
-## Usage
+Использование (Usage)
+Как играть и тестировать проект.
 
-Explain how to test the project and give some example.
+Запустите игру.
 
-```bash
-Example
-```
+Первый ход всегда делает игрок X (это отображается в левом нижнем углу).
 
-## Deploy
+Нажимайте на пустые клетки, чтобы поставить свой знак. Игроки ходят по очереди.
 
-Describe the tools needed to deploy a new project.
+Как только один из игроков соберет три своих знака в ряд (по горизонтали, вертикали или диагонали), игра завершится сообщением о победе.
 
-## Technologies
+Если все 9 клеток заполнены, а победителя нет — объявляется ничья.
 
-_Name the technologies used in the project._ 
-* [Spring](https://spring.io/) - Framework Used.
-* [React](https://reactjs.org/) - UI Library.
-* [Hibernate](https://hibernate.org/) - ORM.
+Нажмите кнопку «Старт» внизу, чтобы сбросить поле и начать новую игру.
 
-## Contributing
+Пример кода, отвечающего за проверку победы:
 
-Describe the steps to follow if someone wants to contribute to your project.
+csharp
+private bool CheckRows()
+{
+    for (int i = 0; i < 3; i++)
+    {
+        if (buttons[i, 0].Text == current_player &&
+            buttons[i, 1].Text == current_player &&
+            buttons[i, 2].Text == current_player)
+        {
+            return true;
+        }
+    }
+    return false;
+}
+Развертывание (Deploy)
+Для того чтобы запустить игру на другом компьютере без Visual Studio, вам нужно:
 
-## Documentation
+В Visual Studio переключить конфигурацию решения с Debug на Release.
 
-Specify [where](https://es.wikipedia.org/wiki/Wikipedia:Portada) people can find more documentation about your project.
+В меню выбрать «Сборка» -> «Опубликовать».
 
-## Acknowledgments
+Выбрать «Папка» и указать путь для сохранения.
 
-_Mention all those who helped you build the project, inspired you etc._
+После публикации вы получите папку с .exe файлом и зависимостями, которую можно перенести на любой ПК с Windows и запустить.
 
-* [Linus Torvalds](https://github.com/torvalds)
-* [Dan Abramov](https://github.com/gaearon)
+Технологии (Technologies)
+В проекте использованы следующие технологии:
 
-## License
-Describe the project [license](https://choosealicense.com/) agreements.
+C# — язык программирования.
+
+.NET Framework / Windows Forms — платформа и графический интерфейс для создания настольных приложений.
+
+Visual Studio — среда разработки.
+
+Как внести свой вклад (Contributing)
+Если вы хотите улучшить игру:
+
+Сделайте форк (Fork) этого репозитория.
+
+Создайте новую ветку (git checkout -b feature/НоваяФункция).
+
+Внесите свои изменения и закоммитьте их (git commit -m 'Добавил новую функцию').
+
+Отправьте изменения в ваш форк (git push origin feature/НоваяФункция).
+
+Откройте Pull Request в оригинальном репозитории.
+
+Документация (Documentation)
+Более подробную информацию о работе с Windows Forms и языке C# вы можете найти в официальной документации Microsoft:
+
+Документация по Windows Forms
+
+Руководство по C#
+
+Благодарности (Acknowledgments)
+Вдохновение для создания проекта — желание поиграть в классическую игру без рекламы.
+
+Примеры реализации логики игрового поля взяты из учебных материалов
