@@ -19,6 +19,7 @@
    git clone https://github.com/Horick209/crestici.git
 Откройте файл решения (.sln) в Visual Studio.
 Вот так должна выглядеть поле для игры 
+
 <img width="364" height="482" alt="image" src="https://github.com/user-attachments/assets/9f35216e-c511-47b4-8836-4ee3e40252e2" />
 
 
