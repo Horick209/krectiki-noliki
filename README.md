@@ -1,6 +1,7 @@
-# Project Title
+# Krectiki nolici
 
-Basic description of your project.
+проект создан что бы можно было самому себе сделать крестики нолики без рекламы 
+
 
 ## Instalation
 
